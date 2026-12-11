@@ -1,0 +1,26 @@
+---
+title: EXSPEEDITE 2026 U.S.-Canada Commercial Border Gateways and Ocean-Rail Ports
+homepage: https://exspeedite.com/us-canada-border-gateways-directory
+category: Transportation
+description: CC-BY-4.0 Frictionless Data Package (CSV, JSON, datapackage.json) indexing 16 North America commercial freight gateways (12 U.S.-Canada truck border crossings and 4 Canadian ocean-rail intermodal ports) with official U.S. CBP Schedule D port codes, CBSA commercial office codes, UN/LOCODEs, ACE/ACI/FAST lane status, highway corridors, and Class I rail operators (CN, CPKC, BNSF, CSX, Norfolk Southern). Mirrored on GitHub at https://github.com/stjmelliott/exspeedite-freight-ai-toolkit/tree/main/packages/us-canada-border-gateways-dataset
+version: 2026.12.0
+keywords: freight,transportation,border crossings,ports,CBP,CBSA,UN/LOCODE,intermodal,rail,US,Canada
+image:
+temporal: 2026
+spatial: United States, Canada
+access_level: public
+copyrights: Exspeedite LLC
+accrual_periodicity: annual
+specification: https://exspeedite.com/data/us-canada-border-gateways-2026.json
+data_quality: true
+data_dictionary: https://exspeedite.com/us-canada-border-gateways-directory
+language: en
+license: CC-BY-4.0
+publisher: Exspeedite Research
+organization: Exspeedite LLC
+issued_time: 2026-12-11
+sources:
+  - name: Direct CSV Download
+    access_url: https://exspeedite.com/data/us-canada-border-gateways-2026.csv
+  - name: Direct JSON Download
+    access_url: https://exspeedite.com/data/us-canada-border-gateways-2026.json
